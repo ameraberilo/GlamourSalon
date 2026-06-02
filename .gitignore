@@ -1,0 +1,7 @@
+SalonAPI/bin/
+SalonAPI/obj/
+SalonAPI/.vs/
+salon_app/build/
+salon_app/.dart_tool/
+salon_app/.idea/
+**/appsettings.json
